@@ -1,5 +1,31 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Role Setup
+
+Flow demo FishScape yang dipakai saat ini:
+
+1. Register publik selalu membuat akun dengan role `customer`
+2. Akun dengan role `seller` atau `admin` dibuat secara internal di Supabase
+3. Role `seller` dan `admin` bisa mengakses `/dashboard` untuk CRUD produk
+4. Role `customer` tetap hanya untuk belanja
+
+Untuk mengubah akun menjadi `seller` atau `admin`, update kolom `role` di tabel
+`profiles` lewat Supabase Table Editor atau SQL Editor:
+
+```sql
+update profiles
+set role = 'seller'
+where id = 'USER_ID_ANDA';
+```
+
+atau:
+
+```sql
+update profiles
+set role = 'admin'
+where id = 'USER_ID_ANDA';
+```
+
 ## Getting Started
 
 First, run the development server:

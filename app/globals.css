@@ -1,36 +1,39 @@
 @import "tailwindcss";
 
-@layer base {
-  :root {
-    --background: 240 100% 99%;
-    --foreground: 200 50% 10%;
+@theme {
+  /* Ocean Blues */
+  --color-ocean-50: #f0f9ff;
+  --color-ocean-100: #e0f2fe;
+  --color-ocean-200: #bae6fd;
+  --color-ocean-300: #7dd3fc;
+  --color-ocean-400: #38bdf8;
+  --color-ocean-500: #0ea5e9;
+  --color-ocean-600: #0284c7;
+  --color-ocean-700: #0369a1;
+  --color-ocean-800: #075985;
+  --color-ocean-900: #0c4a6e;
 
-    --primary: 199 89% 48%;      /* ocean-500 */
-    --primary-foreground: 0 0% 100%;
+  /* Aqua/Teal */
+  --color-aqua-50: #f0fdfa;
+  --color-aqua-100: #ccfbf1;
+  --color-aqua-300: #5eead4;
+  --color-aqua-500: #14b8a6;
+  --color-aqua-700: #0f766e;
 
-    --secondary: 174 72% 56%;    /* aqua teal */
-    --secondary-foreground: 200 50% 10%;
+  /* Coral/Orange accent */
+  --color-coral-400: #fb923c;
+  --color-coral-500: #f97316;
+  --color-coral-600: #ea580c;
 
-    --accent: 25 95% 53%;        /* coral orange */
-    --accent-foreground: 0 0% 100%;
-
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 200 50% 10%;
-
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 199 89% 48%;
-
-    --radius: 0.75rem;
-  }
+  --radius: 0.75rem;
 }
 
 @layer base {
+  * {
+    border-color: var(--color-ocean-100);
+  }
   body {
-    background-color: hsl(var(--background));
-    color: hsl(var(--foreground));
+    background-color: var(--color-ocean-50);
+    color: #0c4a6e;
   }
 }

@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: 240 100% 99%;
+    --foreground: 200 50% 10%;
+
+    --primary: 199 89% 48%;      /* ocean-500 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 174 72% 56%;    /* aqua teal */
+    --secondary-foreground: 200 50% 10%;
+
+    --accent: 25 95% 53%;        /* coral orange */
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 50% 10%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 199 89% 48%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
